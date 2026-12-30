@@ -64,5 +64,3 @@ Time, h | Temperature, C
 
 ## Как запустить
 Создать в Visual Studio консольное приложение C++, добавить в него `Loops with precondition and postcondition.cpp` и запустить без отладки: `Ctrl+F5`.
-
-<img width="680" height="852" alt="image" src="https://github.com/user-attachments/assets/05622b96-6cb2-4c78-8faa-a288d49028cf" />
